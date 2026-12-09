@@ -11,5 +11,7 @@ public class Practice1 {
         System.out.println("Lost Commit");
 
         System.out.println("rebase");
+
+        System.out.println("cherry-pick check");
     }
 }
