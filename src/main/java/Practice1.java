@@ -6,6 +6,8 @@ public class Practice1 {
         System.out.println("Hello4");
         System.out.println("Hello5");
 
+        System.out.println("stash check");
+
         System.out.println("Lost Commit");
 
         System.out.println("rebase");
