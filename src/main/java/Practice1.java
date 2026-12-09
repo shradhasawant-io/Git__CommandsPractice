@@ -2,7 +2,7 @@ public class Practice1 {
     public static void main(String[] args) {
         System.out.println("Hello");
         System.out.println("Hello2");
-        System.out.println("Hello33");
+        System.out.println("Hello_All");
         System.out.println("Hello4");
         System.out.println("Hello5");
     }
